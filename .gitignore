@@ -1,0 +1,27 @@
+# macOS system files
+.DS_Store
+
+# Build artifacts
+app
+app.dSYM/
+*.o
+*.out
+*.exe
+*.log
+
+# VS Code settings (optional)
+.vscode/
+
+# Dependencies (only if not managed via package manager like vcpkg or Conan)
+dependencies/
+
+# CMake files (if used later)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Backup files
+*~
+*.swp
+*.bak
